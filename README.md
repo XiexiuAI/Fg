@@ -454,27 +454,17 @@ make build && make test && make vet
 
 <br/>
 
-## 开源协议
+**功能视频展示**
 
-[MIT](LICENSE) © Fg小助手 contributors
-
-> 安全工具模块仅供合法授权测试与教学使用。
-
-<br/>
-
-## Star 趋势
-
-<a href="https://www.star-history.com/#XiexiuAI/FgX&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=XiexiuAI/FgX&type=Date&theme=dark" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=XiexiuAI/FgX&type=Date" width="100%" />
-  </picture>
-</a>
-
----
-
-<p align="center">
-  <sub>如果 Fg小助手 对你有帮助，欢迎 <a href="https://github.com/XiexiuAI/FgX">Star ⭐</a> 支持项目</sub>
-</p>
-
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/5f227f55-0515-46c3-8113-1a74f0863cda" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/5da3f268-a343-4903-86a8-1bfc82940d8a" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/f85ca0c0-1460-48a7-8f3f-37d681ae9718" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/b313b348-553d-49ac-9f24-10384ce9ee21" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/08bbdc9f-613a-4717-b419-b3a61c87cd93" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/39eab19a-10bb-4f1b-8542-749b6c784ff0" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/46e99f79-cd1c-4fbe-80d8-ccdceed12d79" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/36db94e5-284c-428b-9114-775dde411850" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/c57ec0a3-de78-4d9a-b586-a45a3f055d26" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/9f2b144c-8092-4cf1-8344-f8b742478e9e" />
+<img width="2559" height="1368" alt="image" src="https://github.com/user-attachments/assets/2162fed3-9e37-4dea-a9cb-fe1df09b8ca8" />
 
