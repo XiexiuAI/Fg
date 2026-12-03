@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="docs/logo.png" alt="Fg小助手" width="96"/>
-</p>
 
 <h1 align="center">Fg小助手</h1>
 
